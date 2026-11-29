@@ -1,0 +1,47 @@
+# Local Python environments
+.venv/
+venv/
+
+# Python bytecode, tooling caches, and package metadata
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# Generated coverage reports
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Build output and frontend dependencies
+build/
+dist/
+node_modules/
+.next/
+
+# Local credentials; keep sanitized configuration examples trackable
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Agent runtime state and logs
+.langgraph_api/
+.local-runtime/
+.runtime/
+*.log
+
+# JetBrains IDE files
+.idea/
+*.iml
+
+# macOS metadata
+.DS_Store
+._*
